@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Deepika K - Portfolio</title>
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <nav class="container mx-auto flex justify-between items-center p-4">
+      <h1 class="logo text-2xl font-bold text-gray-900">Deepika K</h1>
+      <ul class="nav-links flex space-x-6 text-lg font-medium">
+        <li><a href="#home" class="hover:text-purple-600 transition-colors">Home</a></li>
+        <li><a href="#about" class="hover:text-purple-600 transition-colors">About Me</a></li>
+        <li><a href="#contact" class="hover:text-purple-600 transition-colors">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero flex flex-col items-center justify-center text-center py-16">
+    <div class="profile-img-wrapper mb-6">
+      <img src="deepika.jpg" alt="Deepika K" class="profile-img">
+    </div>
+    <h1 class="text-5xl sm:text-6xl font-extrabold text-gray-900 mb-4 hover:text-pink-500 transition-colors">Deepika K</h1>
+    <p class="text-xl sm:text-2xl font-medium text-gray-600 max-w-2xl">
+      A data science student with a passion to become a full stack developer.
+    </p>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about-section bg-white bg-opacity-50 p-8 rounded-lg shadow-lg mb-8">
+    <h2 class="section-title text-3xl font-semibold text-center mb-4 text-gray-800">About Me</h2>
+    <p class="text-lg text-gray-700 text-center mb-6">
+      I am a dedicated data science student, always seeking to expand my knowledge and skills. My journey is driven by a profound interest in combining analytical insights with the creative power of full stack development. I am excited to build intuitive and robust applications that solve real-world problems.
+    </p>
+
+    <!-- Skills -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 text-center mb-6">
+      <div>
+        <h3 class="text-xl font-semibold mb-2 text-gray-800">Programming Skills</h3>
+        <ul class="skills-list list-disc list-inside text-lg text-gray-700 space-y-1 inline-block text-left">
+          <li>Python</li>
+          <li>Java</li>
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>JavaScript</li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="text-xl font-semibold mb-2 text-gray-800">Languages Known</h3>
+        <ul class="skills-list list-disc list-inside text-lg text-gray-700 space-y-1 inline-block text-left">
+          <li>Tamil</li>
+          <li>English</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Education -->
+    <div class="education text-center">
+      <h3 class="text-xl font-semibold mb-2 text-gray-800">Education</h3>
+      <ul class="education-list list-disc list-inside text-lg text-gray-700 space-y-1 inline-block text-left">
+        <li>10th - State Board, Government Higher Secondary School – 76% (2022)</li>
+        <li>12th - State Board, Government Higher Secondary School Matric – 80% (2024)</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <footer id="contact" class="footer bg-gray-900 text-white rounded-t-lg shadow-lg mt-auto p-8 text-center">
+    <h2 class="text-2xl font-bold mb-4">Contact</h2>
+    <p class="text-lg text-gray-300">Email: <a href="mailto:13457ds2024@princescience.in" class="text-purple-400 hover:underline">13457ds2024@princescience.in</a></p>
+    <p class="text-lg text-gray-300">Mobile: <a href="tel:9000897340" class="text-purple-400 hover:underline">9000897340</a></p>
+    <div class="text-gray-500 text-sm mt-6">&copy; 2024 Deepika K. All rights reserved.</div>
+  </footer>
+
+</body>
+</html>
